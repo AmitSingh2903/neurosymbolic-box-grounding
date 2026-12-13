@@ -1,0 +1,9 @@
+dim,mode,Containment Consistency (%),Disjoint Faithfulness (%),Held-Out Multi-Hop Accuracy (%)
+8,baseline,100.00,0.00,100.00
+8,debiased,100.00,100.00,100.00
+16,baseline,100.00,0.00,100.00
+16,debiased,100.00,100.00,100.00
+32,baseline,100.00,0.00,100.00
+32,debiased,96.55,100.00,100.00
+64,baseline,100.00,0.00,100.00
+64,debiased,100.00,100.00,100.00
